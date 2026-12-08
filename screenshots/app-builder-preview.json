@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Люсия Ангвиссола",
+      "hasCanvas": false,
+      "bodyTextLen": 234,
+      "bodyTextHash": "0ef7252a5e00e47e7de3844212768efc06a2d888c3d98b5c8cef79a9acb53b22",
+      "bodyTextPrefix": "ЛЮСИЯ АНГВИССОЛА Начало 01 / 08 1557 ЭПОХА ВОЗРОЖДЕНИЯ · ИТАЛИЯ ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Люсия Ангвиссола",
+      "hasCanvas": false,
+      "bodyTextLen": 217,
+      "bodyTextHash": "66d3e96ff1ea33aba8130c17d3dbb887eab420ab14a011ec824b150cfd8fd47d",
+      "bodyTextPrefix": "Начало 01 / 08 1557 ЭПОХА ВОЗРОЖДЕНИЯ · ИТАЛИЯ Люсия Ангвиссола ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
